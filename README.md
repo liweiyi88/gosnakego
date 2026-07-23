@@ -1,6 +1,9 @@
 <p align="center">
 <img src="assets/logo_snake.png" alt="gosnakego" title="gosnakego" />
 </p>
+
+[简体中文](README.zh-CN.md) | [日本語](README.ja.md)
+
 A snake game written in Go
 
 ![snake](https://github.com/liweiyi88/gosnakego/blob/main/assets/gosnakego.gif)
